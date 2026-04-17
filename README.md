@@ -1,1 +1,3 @@
-# pokemarket-fine-tuners
+# PokéMarket-Fine-Tuners
+
+PokéMarket es una plataforma digital que se dedica a la gestión, valoración, y a la compra y venta de cartas Pokémon de colección. Pokémarket, a diferencia de otros mercados, está diseñado para capturar la identidad de cada carta, donde el valor real de la misma está dado por factores como la edición de impresión, el idioma, el acabado visual y el grado de conservación profesional (graduación PSA o BGS). La plataforma permite a los usuarios participar en subastas, consultar precios basados en datos confiables y acceder a herramientas que muestran tendencias y cambios de valor. En conjunto, PokéMarket funciona como un mercado, una fuente de información y una herramienta de análisis, enfocado en transacciones seguras y mejor informadas dentro del mundo de los coleccionistas de cartas Pokémon.
